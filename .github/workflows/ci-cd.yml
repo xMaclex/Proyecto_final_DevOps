@@ -41,5 +41,5 @@ jobs:
       run: |
         curl -X POST -H "Authorization: Bearer ${{ secrets.RENDER_API_KEY }}" \
         -H "Content-Type: application/json" \
-        -d '{"serviceId":"YOUR_SERVICE_ID"}' \
+        -d '{"serviceId":"srv-d4vpb3ggjchc73d14a2g"}' \
         https://api.render.com/deploy/srv-xxxxxxx
